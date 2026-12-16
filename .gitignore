@@ -1,0 +1,11 @@
+# Build files
+*.exe
+*.o
+*.obj
+*.out
+
+# IDE and temporary files
+*.log
+*.tmp
+.DS_Store
+Thumbs.db
