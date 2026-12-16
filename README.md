@@ -62,6 +62,7 @@ For example, `signed_number` is -37. Its 64-bit two's-complement representation 
 x86-64 stores the least significant byte at the lowest memory address. For `qword_value = 0x1122334455667788`, the byte order in memory (from the lowest address to the highest) is:
 
 `88 77 66 55 44 33 22 11`
+x86-64 uses little-endian byte ordering because it follows the original x86 architecture. This also maintains compatibility with earlier x86 processors. The least significant byte is stored at the lowest memory address.
 
 ### Answers to the data representation questions
 
@@ -110,17 +111,33 @@ The signed result is stored as a 64-bit two's-complement value: `0xFFFFFFFFFFFFF
 
 ### Screenshots
 
-Add your own SASM debugger screenshots to `docs/screenshots/` after running the program. The screenshots should show:
+The following screenshots were captured during program verification in SASM. They demonstrate the program structure, register operations, memory transfers, and arithmetic results.
 
-1. The program assembled and executed in SASM.
-2. The declared values and their sizes in the data section.
-3. The loaded values in registers.
-4. The copied values in `.bss`.
-5. The arithmetic results in memory.
-6. The division quotient and remainder.
-7. The signed result in hexadecimal.
+All screenshots are stored in the `docs/screenshots/` directory.
 
-Screenshots are not included yet because they must show the actual values from your SASM session.
+**1. Program Structure**
+
+![Program Structure](docs/screenshots/01_program_structure.png)
+
+**2. Register Operations**
+
+![Register Operations](docs/screenshots/02_register_operations.png)
+
+**3. Memory Transfer**
+
+![Memory Transfer](docs/screenshots/03_memory_transfer.png)
+
+**4. Arithmetic Operations**
+
+![Arithmetic Operations](docs/screenshots/04_arithmetic_operations.png)
+
+**5. Division Operation**
+
+![Division Operation](docs/screenshots/05_division_operation.png)
+
+**6. Signed Arithmetic**
+
+![Signed Arithmetic](docs/screenshots/06_signed_arithmetic.png)
 
 ## E. Instructions to Assemble and Run
 
